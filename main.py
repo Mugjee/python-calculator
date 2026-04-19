@@ -40,9 +40,9 @@ def main():
             elif keuze == "2":
                 resultaat = subtract(a, b)
             elif keuze == "3":
-                resultaat == multiply(a, b)
+                resultaat = multiply(a, b)
             elif keuze == "4":
-                resultaat == divide(a, b)
+                resultaat = divide(a, b)
 
             print(f"Resultaat: {resultaat}")
 
@@ -50,4 +50,5 @@ def main():
             print(f"Fout: {fout}")
 
 
+print("Calculator started")
 main()
